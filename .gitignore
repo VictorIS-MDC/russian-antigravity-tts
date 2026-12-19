@@ -1,0 +1,40 @@
+# Secrets & API keys (NEVER commit)
+*key*.txt
+*keys*.txt
+*.key
+*.pem
+.env
+.env.*
+config.json
+hooks.json
+
+# Runtime state, logs & cached audio
+*.log
+*.pid
+*.flag
+*.wav
+*.mp3
+*.tmp
+last_text.txt
+last_spoken.json
+last_audio_meta.json
+progress.json
+
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Heavy offline TTS binaries & neural weights (downloaded on demand)
+models/
+Piper/
+Silero/
+*.onnx
+*.onnx.json
+*.pt
+*.pth
+
+# Release build artifacts & local helper scripts
+dist/
+publish_to_github.bat
